@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Reportar Incidente</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+
+<h1>Registro de Incidentes</h1>
+
+<nav>
+<ul>
+<li><a href="index.html">Inicio</a></li>
+<li><a href="reportar.html">Reportar Incidente</a></li>
+<li><a href="tickets.html">Listado de Tickets</a></li>
+</ul>
+</nav>
+
+</header>
+
+<main>
+
+<form>
+
+<label>Nombre</label>
+<input type="text" required>
+
+<label>Correo Electrónico</label>
+<input type="email" required>
+
+<label>Categoría</label>
+
+<select required>
+<option>Seleccione</option>
+<option>Hardware</option>
+<option>Software</option>
+<option>Redes</option>
+</select>
+
+<label>Descripción</label>
+
+<textarea rows="6"></textarea>
+
+<button class="btn primary" type="submit">
+Enviar
+</button>
+
+<button class="btn secondary" type="reset">
+Limpiar
+</button>
+
+</form>
+
+</main>
+
+<footer>
+<p>© 2026 Sistema Help Desk</p>
+</footer>
+
+</body>
+</html>
